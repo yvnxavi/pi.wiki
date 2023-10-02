@@ -8,4 +8,4 @@ Buscamos uma solução em um website para agregar uma gama de informações conc
 Este documento descreve os detalhes sobre as características do projeto IFPI Cidades a ser desenvolvido.
 
 # 4 Visão Geral
-# O website oferecerá uma maneira informatizada e eficiente dos dados coletados das cidades estudadas. O leitor vai encontrar nele informações como fotos, resumos, vídeos e etc. Cada visitante terá acesso ao histórico cultural, locais de lazer, ademais de informações gerais sobre saúde, educação.
+## O website oferecerá uma maneira informatizada e eficiente dos dados coletados das cidades estudadas. O leitor vai encontrar nele informações como fotos, resumos, vídeos e etc. Cada visitante terá acesso ao histórico cultural, locais de lazer, ademais de informações gerais sobre saúde, educação.
