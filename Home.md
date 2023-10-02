@@ -2,14 +2,12 @@
   <thead>
     <tr>
       <th colspan="2">Nome/th>
-    </tr>
-   <tr>
+    
+  
       <th colspan="2">Responsabilidade/th>
-    </tr>
-   <tr>
+
       <th colspan="2">Email/th>
-    </tr>
-   <tr>
+
       <th colspan="2">Github/th>
     </tr>
   </thead>
