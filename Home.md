@@ -1,21 +1,9 @@
-<table>
-  <thead>
-    <tr>
-      <th colspan="2">Nome</th>
-    
-  
-      <th colspan="2">Responsabilidade</th>
+# Projeto cidade INFO
 
-      <th colspan="2">Email</th>
-
-      <th colspan="2">Github</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>The table body</td>
-      <td>with two columns</td>
-    </tr>
-  </tbody>
-</table>
-
+#Equipe
+| Nome | Responsabilidade | E-mail | Github
+| ---------- | ---------- | ---------- | ----------
+| João Gustavo | Criar a página Documento de Visão: Propósito, Escopo e Visão Geral do projeto. | E-caang.2022119isinf21@aluno.ifpi.edu.br | jgustavvo223
+| Lanna Isabeli | Criar a página HOME: membro da equipe e suas responsabilidades. | caang.2022119isinf31@aluno.ifpi.edu.br | Github
+| Maria Clara | Criar telas o que comer, o que fazer e onde ficar | caang.2022119isinf35@aluno.ifpi.edu.br | mcsl_
+| Yan Derly | Modificar o template do bootstrap(Carrossel) com as informações do seu projeto. | caang.2022119isinf40@aluno.ifpi.edu.br | yvnxavi
