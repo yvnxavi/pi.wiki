@@ -1,14 +1,14 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2">Nome/th>
+      <th colspan="2">Nome</th>
     
   
-      <th colspan="2">Responsabilidade/th>
+      <th colspan="2">Responsabilidade</th>
 
-      <th colspan="2">Email/th>
+      <th colspan="2">Email</th>
 
-      <th colspan="2">Github/th>
+      <th colspan="2">Github</th>
     </tr>
   </thead>
   <tbody>
