@@ -3,7 +3,7 @@
 ##  Este documento possui como propósito a implementação sócio-cultural para a sociedade por nós envolvidos
 
 ## 1.2 Escopo
-# Este projeto tem como finalidade suprir a necessidade de conhecimento para com as diversidades etnológicas das cidades referente a vida acadêmica dos alunos da escola IFPI Campus Angical
+##  Este projeto tem como finalidade suprir a necessidade de conhecimento para com as diversidades etnológicas das cidades referente a vida acadêmica dos alunos da escola IFPI Campus Angical
 Buscamos uma solução em um website para agregar uma gama de informações concebidas pelos alunos para a população em geral da área.
 Este documento descreve os detalhes sobre as características do projeto IFPI Cidades a ser desenvolvido.
 
