@@ -1,11 +1,9 @@
 # 1 Indrodução
 ## 1.1 Propósito
-Este documento possui como propósito a implementação sócio-cultural para a sociedade por nós envolvidos
+Este documento possui como propósito a implementação de um site mostrando pontos principais sobre a cidade de Regeneração do Piauí, juntos com o apoio do professor Mike Araújo
 
 ## 1.2 Escopo 
-Este projeto tem como finalidade suprir a necessidade de conhecimento para com as diversidades etnológicas das cidades referente a vida acadêmica dos alunos da escola IFPI Campus Angical
-Buscamos uma solução em um website para agregar uma gama de informações concebidas pelos alunos para a população em geral da área.
-Este documento descreve os detalhes sobre as características do projeto IFPI Cidades a ser desenvolvido.
+Este projeto tem como finalidade mostrar os principais aspectos da cidade, sua história, saúde, pontos turísticos e outros. Buscamos uma maneira de fazer conhecer mais sobre ela de forma mais simplificada, a partir do uso da internet. Este site deverá ter tópicos sobre a saúde, educação, pontos turísticos e história 
 
 # 4 Visão Geral
 O website oferecerá uma maneira informatizada e eficiente dos dados coletados das cidades estudadas. O leitor vai encontrar nele informações como fotos, resumos, vídeos e etc. Cada visitante terá acesso ao histórico cultural, locais de lazer, ademais de informações gerais sobre saúde, educação.
