@@ -1,7 +1,7 @@
 
 # Projeto cidade INFO
 
-#Equipe
+#links
 | link | url 
 | ---------- | ---------- 
 marvelapp | https://marvelapp.com/prototype/ejgfca8/screen/92515695/handoff
