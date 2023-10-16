@@ -1,6 +1,6 @@
 # Projeto cidade INFO
 
-#Equipe
+# Equipe
 | Nome | Responsabilidade | E-mail | Github
 | ---------- | ---------- | ---------- | ----------
 | João Gustavo | Criar a página Documento de Visão: Propósito, Escopo e Visão Geral do projeto. | E-caang.2022119isinf21@aluno.ifpi.edu.br | jgustavvo223
