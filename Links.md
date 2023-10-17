@@ -12,3 +12,6 @@
 
 ***
 [Tia Tatá](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2358.3157984048366!2d-42.692131764925435!3d-6.2375338254975965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7852841d9d90ddb%3A0x6617d0cc753c4805!2zVGlhIFRhdMOhIGVzcGHDp28gZGUgYWxpbWVudGHDp8Ojbw!5e0!3m2!1spt-BR!2sbr!4v1697540575972!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade")
+
+***
+[Praça de São Gonçalo](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1249.2726069969297!2d-42.6884542198549!3d-6.23822717467944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x785286a64fa63e7%3A0xd39c175032c11dc5!2sIgreja%20Matriz%20de%20S%C3%A3o%20Gon%C3%A7alo%20da%20Regenera%C3%A7%C3%A3o!5e0!3m2!1spt-BR!2sbr!4v1697540789166!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade)
