@@ -15,3 +15,6 @@
 
 ***
 [Praça de São Gonçalo](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1249.2726069969297!2d-42.6884542198549!3d-6.23822717467944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x785286a64fa63e7%3A0xd39c175032c11dc5!2sIgreja%20Matriz%20de%20S%C3%A3o%20Gon%C3%A7alo%20da%20Regenera%C3%A7%C3%A3o!5e0!3m2!1spt-BR!2sbr!4v1697540789166!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade)
+
+***
+[Morro da Cruz](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0498742900245!2d-42.68800852500927!3d-6.25716059373137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x785299241f968e1%3A0xa020a726fbf71e55!2sMirante%20do%20Morro%20da%20Cruz!5e0!3m2!1spt-BR!2sbr!4v1697541770049!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade")
