@@ -1,5 +1,5 @@
 # Projeto cidade INFO
-O projeto é running example da disciplina de Projeto Integrador.
+O projeto faz parte da disciplina de Projeto Integrador.
 
 # Equipe
 | Nome | Responsabilidade | E-mail | Github
