@@ -3,7 +3,7 @@
 |---|---
 |[Espetíssimo Restobar]| https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d833.8005967357092!2d-42.687187573449165!3d-6.231211957387402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x78529091d6002c1%3A0xd88f6bf30bc17767!2sESPET%C3%8DSSIMO_RESTOBAR!5e0!3m2!1spt-BR!2sbr!4v1697539923235!5m2!1spt-BR!2sbr" 
 |---|---
-|Samuel Sorvetes |https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d991.5498061142445!2d-42.6903049729643!3d-6.2374515314448775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7852919ecac779f%3A0x9f2d67ea37f09d39!2sSamuel%20Sorvetes!5e0!3m2!1spt-BR!2sbr!4v1697540247574!5m2!1spt-BR!2sbr
+|Samuel Sorvetes | https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d991.5498061142445!2d-42.6903049729643!3d-6.2374515314448775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7852919ecac779f%3A0x9f2d67ea37f09d39!2sSamuel%20Sorvetes!5e0!3m2!1spt-BR!2sbr!4v1697540247574!5m2!1spt-BR!2sbr
 
 |Pizzaria Sorvete-Lanches] |https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.095455107849!2d-42.68909601891868!3d-6.238550354225128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7852841cb04fa09%3A0x38fe1a96e4095c81!2sPizzaria%20Sorv-Lanches!5e0!3m2!1spt-BR!2sbr!4v1697540394313!5m2!1spt-BR!2sbr
 
