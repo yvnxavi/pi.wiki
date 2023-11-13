@@ -11,23 +11,13 @@
 
 |id | Tarefas |Status|
 |---|---|---|
-|001|Fazer o backlog |andamkento|
-|002|--|--|
-|003|--|--|
-|004|--|--|
+|001|Fazer o backlog |Em andamento|
+|002|Prototipar designs das telas |Em andamento|
+|003|Ajustar as Páginas|--|
+|004|Add descrição do projeto da tela HOME.|--|
 |005|--|--|
 |006|--|--|
 |007|--|--|
 |008|--|--|
 |009|--|--|
 |010|--|--|
-|011|--|--|
-|012|--|--|
-|013|--|--|
-|014|--|--|
-|015|--|--|
-|016|--|--|
-|017|--|--|
-|018|--|--|
-|019|--|--|
-|020|--|--|
