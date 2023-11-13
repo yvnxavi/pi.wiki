@@ -5,6 +5,7 @@
 | Tela | Link 
 | ---------- | ----------| 
 |Home | https://marvelapp.com/prototype/ejgfca8/screen/92515695/handoff|
+|Todas as Telas|https://marvelapp.com/prototype/ejgfca8/screens|
 
 # Tarefas
 
