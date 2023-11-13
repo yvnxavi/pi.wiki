@@ -9,15 +9,14 @@
 
 # Tarefas
 
-|id | Tarefas |Status|
+| id | Tarefas |Status|
 |---|---|---|
-|001|Fazer o backlog |Em andamento|
-|002|Prototipar designs das telas |Em andamento|
-|003|Ajustar as Páginas|--|
-|004|Add descrição do projeto da tela HOME.|--|
-|005|--|--|
-|006|--|--|
-|007|--|--|
-|008|--|--|
-|009|--|--|
-|010|--|--|
+| Daniel90DG12 |Fazer o backlog |Em andamento|
+| mcslre |Prototipar designs das telas |Em andamento|
+| ifpilanna |Ajustar as Páginas|--|
+| yvnxavi | Códigos das telas | em andamento| 
+| jgustavvo223 |Add descrição do projeto da tela HOME.|--|
+| jgustavvo223 | Revisão Documento de Visão | Feito | 
+| ifpilanna | Revisão home |Feito|
+| mcslre | Criar telas o que comer, o que fazer e onde ficar | Feito|
+| Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos| Feito |
