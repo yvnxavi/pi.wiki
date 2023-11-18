@@ -1,5 +1,5 @@
 # Projeto cidade INFO
-O projeto é running example da disciplina de Projeto Integrador.
+O projeto é running example da disciplina de Projeto Integrador do IFPI Campus Angical.
 
 # Equipe
 | Nome | Responsabilidade | E-mail | Github
