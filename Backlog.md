@@ -17,6 +17,6 @@
 | yvnxavi | Códigos das telas | Em andamento | 
 | jgustavvo223 | Add descrição do projeto da tela HOME | Feito |
 | jgustavvo223 | Revisão Documento de Visão | Feito | 
-| ifpilanna | Revisão home |Feito|
+| yvnxavi  | Revisão home |Feito|
 | mcslre | Criar telas o que comer, o que fazer e onde ficar | Feito|
 | Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |
