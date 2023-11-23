@@ -4,7 +4,7 @@ O projeto é running example da disciplina de Projeto Integrador do Instituto Fe
 # Equipe
 | Nome | Responsabilidade | E-mail | Github
 | ---------- | ---------- | ---------- | ----------
-| Lanna Isabeli | Criar a página HOME, editar telas no figma: membro da equipe e suas responsabilidades | caang.2022119isinf31@aluno.ifpi.edu.br | ifpilanna
+| Lanna Isabeli | Criar a página HOME, editar telas no figma | caang.2022119isinf31@aluno.ifpi.edu.br | ifpilanna
 | Maria Clara | Criar telas o que comer, o que fazer, onde ficar e editar telas no figma | caang.2022119isinf35@aluno.ifpi.edu.br | mcslre
 | Yan Derly | Criar os templates das telas do site | caang.2022119isinf40@aluno.ifpi.edu.br | yvnxavi e yanxavi
 | João Gustavo | Revisão Documento de Visão | E-caang.2022119isinf21@aluno.ifpi.edu.br | jgustavvo223
