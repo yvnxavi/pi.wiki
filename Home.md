@@ -9,3 +9,5 @@ O projeto é running example da disciplina de Projeto Integrador do Instituto Fe
 | Yan Derly | Criar os templates das telas do site | caang.2022119isinf40@aluno.ifpi.edu.br | yvnxavi e yanxavi
 | João Gustavo | Revisão Documento de Visão | E-caang.2022119isinf21@aluno.ifpi.edu.br | jgustavvo223
 | Daniel Maciel | Criar a tela de 'mais informações' nos tópicos|caang.2022119isinf44@aluno.ifpi.edu.br|Daniel90DG12
+
+![alt text](https://github)
