@@ -1,7 +1,7 @@
 # 1 Introdução
 
 ## 1.1 Propósito
-Este documento possui como propósito a implementação de um site mostrando pontos principais sobre a cidade de Regeneração do Piauí.
+Este documento possui como propósito a implementação de um site onde se é mostrado os dados principais sobre a cidade de Regeneração do Piauí, feitos por pesquisas de campo, formulários e usado como base os dados do IBGE.
 
 ## 1.2 Escopo 
 Este projeto tem como finalidade unir as disciplinas de Programação Web e Geografia. O site deverá mostrar os principais aspectos da cidade, e contar curiosidades e atrações nela.
