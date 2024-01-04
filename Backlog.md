@@ -28,4 +28,4 @@
 | yvnxavi/yanxavi | page socioeconomia |Feito|
 | yvnxavi/yanxavi | Links google maps |Feito|
 | yvnxavi/yanxavi | Revisão Backlog |Feito|
-| yvnxavi/yanxavi | Revisão Documento de Visão |Em andamento |
+| yvnxavi/yanxavi | Revisão Documento de Visão | Feito |
