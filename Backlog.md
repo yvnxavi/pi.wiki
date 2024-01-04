@@ -13,12 +13,13 @@
 |---|---|---|
 | Daniel90DG12 | Fazer o backlog | Feito |
 | mcslre | Prototipar designs das telas | Feito |
-| ifpilanna | Ajustar as Páginas | Em andamento |
+| ifpilanna | Criar telas história e dados socioeconômicos no FIGMA | Feito |
 | jgustavvo223 | Add descrição do projeto da tela HOME | Feito |
 | jgustavvo223 | Revisão Documento de Visão | Feito | 
 | yvnxavi/yanxavi | Revisão home |Feito|
-| mcslre | Criar telas o que comer, o que fazer e onde ficar | Feito|
+| mcslre | Criar telas o que comer, o que fazer e onde ficar no FIGMA | Feito|
 | Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |
+| ifpilanna | Revisão de telas no FIGMA | Feito |
 | yvnxavi/yanxavi | page index |Feito|
 | yvnxavi/yanxavi | page lazer |Feito|
 | yvnxavi/yanxavi | page pontos turísticos |Feito|
