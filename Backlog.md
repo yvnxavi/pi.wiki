@@ -16,10 +16,13 @@
 | ifpilanna | Ajustar as Páginas | Em andamento |
 | jgustavvo223 | Add descrição do projeto da tela HOME | Feito |
 | jgustavvo223 | Revisão Documento de Visão | Feito | 
-| yvnxavi  | Revisão home |Feito|
+| yvnxavi/yanxavi | Revisão home |Feito|
 | mcslre | Criar telas o que comer, o que fazer e onde ficar | Feito|
 | Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |
-| yvnxavi/yanxavi  | Tela home |Feito|
-| yvnxavi  | Tela lazer |Feito|
-| yvnxavi  | Tela pontos turísticos |Feito|
-| yvnxavi  |  |Feito|
+| yvnxavi/yanxavi | Tela home |Feito|
+| yvnxavi/yanxavi | Tela lazer |Feito|
+| yvnxavi/yanxavi | Tela pontos turísticos |Feito|
+| yvnxavi/yanxavi | Tela história |Feito|
+| yvnxavi/yanxavi | Tela socioeconomia |Feito|
+| yvnxavi/yanxavi | Links google maps |Feito|
+| yvnxavi/yanxavi | Revisão Backlog |Feito|]
