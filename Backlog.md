@@ -12,20 +12,20 @@
 
 | id | Tarefas |Status|
 |---|---|---|
-| Daniel90DG12 | Fazer o backlog | Feito |
+| Daniel90DG12 | Fazer o BACKLOG | Feito |
 | mcslre | Prototipar designs das telas | Feito |
 | ifpilanna | Criar telas história e dados socioeconômicos no FIGMA | Feito |
 | jgustavvo223 | Add descrição do projeto da tela HOME | Feito |
 | jgustavvo223 | Revisão Documento de Visão | Feito | 
-| yvnxavi/yanxavi | Revisão home |Feito|
+| yvnxavi/yanxavi | Revisão HOME |Feito|
 | mcslre | Criar telas o que comer, o que fazer e onde ficar no FIGMA | Feito|
-| Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |
+| Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |??
 | ifpilanna | Revisão de telas no FIGMA | Feito |
-| yvnxavi/yanxavi | page index |Feito|
-| yvnxavi/yanxavi | page lazer |Feito|
-| yvnxavi/yanxavi | page pontos turísticos |Feito|
-| yvnxavi/yanxavi | page história |Feito|
-| yvnxavi/yanxavi | page socioeconomia |Feito|
+| yvnxavi/yanxavi | page IDEX |Feito|
+| yvnxavi/yanxavi | page LAZER |Feito|
+| yvnxavi/yanxavi | page PONTOS TURÍSTICOS |Feito|
+| yvnxavi/yanxavi | page HISTÓRIA |Feito|
+| yvnxavi/yanxavi | page SOCIOECONOMIA |Feito|
 | yvnxavi/yanxavi | Links google maps |Feito|
-| yvnxavi/yanxavi | Revisão Backlog |Feito|
+| yvnxavi/yanxavi | Revisão BACKLOG |Feito|
 | yvnxavi/yanxavi | Revisão Documento de Visão | Feito |
