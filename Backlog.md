@@ -4,8 +4,8 @@
 ## Protótipos de Tela
 | Tela | Link 
 | ---------- | ----------| 
-|Home | https://marvelapp.com/prototype/ejgfca8/screen/92515695/handoff|
-|Todas as Telas|https://marvelapp.com/prototype/ejgfca8/screens|
+| Home | https://marvelapp.com/prototype/ejgfca8/screen/92515695/handoff|
+| Todas as Telas |https://marvelapp.com/prototype/ejgfca8/screens|
 |FIGMA | https://www.figma.com/file/R9e3ofxAbd6QrEsi8K1Jsv/Untitled?node-id=0%3A1&mode=dev |
 
 # Tarefas
@@ -19,7 +19,7 @@
 | jgustavvo223 | Revisão Documento de Visão | Feito | 
 | yvnxavi/yanxavi | Revisão HOME |Feito|
 | mcslre | Criar telas o que comer, o que fazer e onde ficar no FIGMA | Feito|
-| Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |??
+| Daniel90DG12 | Criar a tela de 'mais informações' nos tópicos | Feito |
 | ifpilanna | Revisão de telas no FIGMA | Feito |
 | yvnxavi/yanxavi | page IDEX |Feito|
 | yvnxavi/yanxavi | page LAZER |Feito|
